@@ -1,9 +1,28 @@
 html {
-  background-color: #F6EBCE;
-  color: #6F5849;
+  background-color: #EEDFC7;
+  color: #533416;
   font-family: 'Quicksand';
 }
 
 h1 {
   text-align: center;
+  border: 3px solid #CE7F20;
+  border-radius: 8px;
+}
+
+img {
+  border: 2px solid #607938;
+  border-radius: 8px;
+}
+
+a {
+  color: #533416;
+}
+
+a:hover {
+  color: #607938;
+}
+
+img {
+  max-width: 100%;
 }

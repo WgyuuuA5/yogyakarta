@@ -4,11 +4,6 @@ html {
   font-family: 'Quicksand';
 }
 
-h1 {
-  text-align: center;
-  border: 3px solid #CE7F20;
-  border-radius: 8px;
-}
 
 img {
   border: 2px solid #607938;
@@ -16,13 +11,35 @@ img {
 }
 
 a {
-  color: #533416;
+  color: #EEDFC7;
 }
 
 a:hover {
-  color: #607938;
+  color: #CE7F20;
 }
 
 img {
   max-width: 100%;
+}
+
+.jumbotron {
+  text-align: center;
+  font-size: 20px;
+  padding: 2%;
+  background-color: #CE7F20;
+  border-top-right-radius: 6px;
+  border-top-left-radius: 6px;
+}
+
+nav li {
+  display: inline;
+  list-style-type: none;
+  margin-right: 2%;
+}
+
+nav {
+   background-color: #533416;
+   padding: 5px;
+   border-bottom-right-radius: 6px;
+   border-bottom-left-radius: 6px;
 }
